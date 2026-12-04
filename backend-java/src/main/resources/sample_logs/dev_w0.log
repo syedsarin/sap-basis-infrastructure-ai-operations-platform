@@ -1,0 +1,6 @@
+2026-12-03 21:58:12 | DYNPRO | INFO | ThInit: work process W0 (PID 10412) initialized in dialog mode.
+2026-12-03 21:59:04 | ABAP/MEM | WARNING | Roll/EM quota reaching 82% for user Z_REP_USER in report ZFI_GL_EXTRACT_ALL.
+2026-12-03 22:01:19 | ABAP/MEM | CRITICAL | TSV_TNEW_PAGE_ALLOC_FAILED: Extended memory exhausted (EM=4096MB). Work process switching to PRIV mode.
+2026-12-03 22:02:45 | DB/HANA | ERROR | SQL error 129: transaction rolled back by an internal error: Allocation failed $REASON$ in ACDOCA query.
+2026-12-03 22:04:10 | GATEWAY | WARNING | NiBufIConnect: connection pending after 5000ms to host bw-app01.sim.local service sapgw01.
+2026-12-03 22:05:33 | TASKH | INFO | ThCheckEmPriv: PRIV mode released for WP 3 after user session termination.

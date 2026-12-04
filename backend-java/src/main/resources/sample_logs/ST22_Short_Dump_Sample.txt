@@ -1,0 +1,4 @@
+2026-12-03 21:42:10 | ST22 | CRITICAL | Runtime Error TSV_TNEW_PAGE_ALLOC_FAILED in program ZFI_GL_EXTRACT_ALL (Client 100, User Z_REP_USER).
+2026-12-03 21:42:11 | ST22 | ERROR | Extended memory EM=4096MB and Heap memory exhausted; dialog work process WP 3 terminated in PRIV mode.
+2026-12-03 21:45:03 | ST22 | WARNING | Runtime Error TIME_OUT occurred in report ZMM_STOCK_AGEING after 600s rdisp/max_wprun_time limit.
+2026-12-03 21:46:19 | ST22 | INFO | Short dump snapshot written to table SNAP; reorg job SAP_REORG_ABAPDUMPS scheduled.

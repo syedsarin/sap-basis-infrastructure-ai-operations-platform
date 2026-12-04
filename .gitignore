@@ -1,0 +1,59 @@
+# Virtual Environments & Local Tool Caches (general)
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment Variables & Secrets
+.env
+frontend/.env
+backend-java/.env
+*.local
+
+# SQLite Database & Local Runtime Data (keep empty directory via .gitkeep)
+backend-java/data/*
+!backend-java/data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Uploaded Logs, Generated Reports & Runtime Exports
+uploads/
+exports/
+reports/*.csv
+reports/*.json
+
+# Node.js & Frontend Build / Caches
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.npm-cache/
+npm-debug.log*
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Java / Spring Boot / Maven (backend-java/)
+backend-java/target/
+**/target/
+backend-java/.env
+backend-java/src/main/resources/application-local.properties
+backend-java/src/main/resources/application-*.local.properties
+backend-java/*.log
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans

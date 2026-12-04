@@ -1,0 +1,4 @@
+2026-12-03 21:50:01 | HANA/SQLDBC | CRITICAL | Database connection failure: SQLDBC error -10709 Connection failed to HANA host s4h-db01:30015.
+2026-12-03 21:51:14 | DB/HANA | ERROR | SQL error 129: transaction rolled back by an internal error: statement memory limit exceeded on ACDOCA.
+2026-12-03 21:52:08 | DB/LOCK | WARNING | Lock wait time exceeded 45s on table BKPF (SM12 enqueue holder BATCH_SCHED).
+2026-12-03 21:53:40 | DB/HANA | INFO | HANA secondary reconnect succeeded; connection pool restored.

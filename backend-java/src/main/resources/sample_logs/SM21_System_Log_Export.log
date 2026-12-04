@@ -1,0 +1,4 @@
+2026-12-03 20:34:41 | R49 | ERROR | Communication error, CPIC return code 020, SAP return code 223 (Destination S4H_TO_BW_PROD).
+2026-12-03 20:34:42 | Q02 | CRITICAL | Stop Workprocess 8, PID 10448, Reason: RFC communication timeout during batch job Z_BW_DELTA_EXTRACTION_FI.
+2026-12-03 20:40:00 | BY4 | WARNING | Database lock wait time exceeded 30s on table BKPF (Client 100).
+2026-12-03 21:00:02 | A08 | INFO | Background job SAP_COLLECTOR_FOR_PERFMONITOR started on server s4h-app01_S4H_00.

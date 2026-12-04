@@ -1,0 +1,6 @@
+Timestamp,Component,Severity,Message
+2026-12-03 20:34:40,SM59,INFO,Testing RFC destination S4H_TO_BW_PROD (Type 3 ABAP)
+2026-12-03 20:34:41,GATEWAY,ERROR,RFC_COMMUNICATION_FAILURE CPIC return code 020 NIECONN_REFUSED on sapgw01
+2026-12-03 20:35:10,SM59,WARNING,Latency warning on VERTEX_TAX_EXT (485 ms) exceeding 300 ms baseline
+2026-12-03 20:36:00,SAPMSSY1,WARNING,Authorization error S_RFC for user RFC_EXT_USER on destination S4H_TO_BW_PROD
+2026-12-03 20:37:05,SM59,INFO,Internal destination TMSADM@S4H.DOMAIN_S4H verified (4 ms)
